@@ -1,0 +1,85 @@
+# Board: pdn-interface-hardware. Split from pdn-kit-hardware/bom-targets.yaml on 2026-12-06
+# (tag pre-split-2026-12-05). Passive groups list only this board's refs; the
+# LCSC choice per group is shared with the other board.
+#
+# Part identity registry: symbol → LCSC, with selection status.
+#
+# Status lifecycle:
+#   ic-locked      ICs / electromechanical parts, chosen at IC intake — LCSC required
+#   value-only     Passive drawn on the schematic with a value, LCSC not yet chosen
+#   passive-locked Passive with LCSC assigned, after schematic review signed off
+#
+# Schematic field convention: the LCSC number lives in the "LCSC Part" property
+# (not "LCSC Part #"). Footprints are global:<name> from the shared global lib.
+#
+# Passives are one entry per value/package group (one LCSC per group, not per ref).
+# Stock figures: jlcparts DB, fetched 2026-12-02. Re-check on order day.
+
+library: global
+path: /home/cyonic/projects/hardware/global-kicad-lib
+
+parts:
+  # --- ICs and electromechanical (from design-log/ic-selection.md) ---
+  - {refs: [U5, U7], symbol: IS31FL3236A-QFLS2-TR, mpn: IS31FL3236A-QFLS2-TR, lcsc: C246443, role: 36-ch LED driver, block: LEDs, status: ic-locked}
+  - {ref: U9, mpn: X096-2864KSWPG01-H30, lcsc: C18723026, role: 0.96" OLED module (SSD1315), block: ui, status: ic-locked}
+  - {refs: [TV2, TV3], mpn: SRV05-4-P-T7, lcsc: C85364, role: jack ESD, block: brain, status: ic-locked}
+
+  - {ref: CN1, symbol: DF40C-50DP-0.4V, mpn: DF40C-50DP-0.4V(51), lcsc: C424645, role: B2B plug 50P (front board), block: interconnect, status: ic-locked, notes: "footprint global:CONN-SMD_DF40C-50DP-0.4V (pads widened to 0.23 mm); pads 51-54 mechanical -> GND; stock 14.6k, extended. Replaces 40P C424643"}
+
+  # --- Passives: capacitors (MLCC, X5R or better) ---
+  - value: 100nF
+    package: "0402"
+    rating: 50V X7R ±10%
+    mpn: Samsung CL05B104KB54PNC
+    lcsc: C307331
+    jlc: basic
+    footprint: global:C0402
+    refs: [C19, C21, C_Motor1, C_VCC1, C_VDD1]
+    status: passive-locked
+  - value: 1uF
+    package: "0402"
+    rating: 25V X5R ±10%
+    mpn: Samsung CL05A105KA5NQNC
+    lcsc: C52923
+    jlc: basic
+    footprint: global:C0402
+    refs: [C26, C1P1, C2P2]
+    status: passive-locked
+    notes: Covers VBUS (C1, 5 V) and OLED pump (16 V req). ~0.4–0.5 µF effective at 5 V on C1.
+  - value: 4.7uF
+    package: "0805"
+    rating: 25V X5R ±10%
+    mpn: Samsung CL21A475KAQNNNE
+    lcsc: C1779
+    jlc: basic
+    footprint: global:C0805
+    refs: [C_VCC2, C_VDD2, C_VCOMH1]
+    status: passive-locked
+    notes: X5R in place of datasheet X7R on OLED VCC/VCOMH (handheld, <85 °C). X7R alt C98195 (ext).
+  - value: 10uF
+    package: "0805"
+    rating: 25V X5R ±10%
+    mpn: Samsung CL21A106KAYNNNE
+    lcsc: C15850
+    jlc: basic
+    footprint: global:C0805
+    refs: [C18, C20]
+    status: passive-locked
+    notes: PMID needs 25 V; ~5–6 µF effective each at 5 V (PMID ≥10 µF eff. met by C3+C4).
+
+  # --- Passives: resistors (0402 thick film, 1%, ±100 ppm/°C unless noted) ---
+  - {value: "470", package: "0402", lcsc: C25117, jlc: basic, footprint: global:R0402, refs: [R37, R38, R39, R40, R41, R42, R43, R44], status: passive-locked, notes: "R37–R44 jack series resistors (P4); move to the front board (interface sheet) with API v1"}
+  - {value: 1.2k, package: "0402", lcsc: C25862, jlc: preferred, footprint: global:R0402, refs: [R31], status: passive-locked}
+  - {value: 3.3k, package: "0402", lcsc: C25890, jlc: basic, footprint: global:R0402, refs: [R24, R26], status: passive-locked, notes: IS31FL3236A REXT (IMAX 23 mA)}
+  - {value: 4.7k, package: "0402", lcsc: C25900, jlc: basic, footprint: global:R0402, refs: [R33, R34, R35], status: passive-locked}
+  - {value: 10k, package: "0402", lcsc: C25744, jlc: basic, footprint: global:R0402, refs: [R30, R32, R45, R46], status: passive-locked, notes: "R16 = INT pull-up (was R5, re-annotated 2026-12-03); R45/R46 SRV05 pin-5 isolation"}
+  - {value: 100k, package: "0402", lcsc: C25741, jlc: basic, footprint: global:R0402, refs: [R3], status: passive-locked}
+  - {value: 620k, package: "0402", lcsc: C137952, jlc: extended, footprint: global:R0402, refs: [R29], status: passive-locked, notes: SSD1315 IREF, kept exact}
+
+  # --- Pending: expansion API v1 parts (2026-12-03), not drawn yet; refs assigned when drawn ---
+  # INT_N pull-up (main) and BOARD_ID resistor (front, ID 5) join the 10k group above (C25744).
+
+  # --- Passives: inductors ---
+
+# Import a missing library part:
+#   kicad-step fetch-part --lcsc-id <LCSC_ID>

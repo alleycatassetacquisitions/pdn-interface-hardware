@@ -1,0 +1,78 @@
+status: draft
+promotionPolicy: Nothing in this file is an enforced design rule. Observations may
+  be wrong. Promote to Konnect add_design_rule or .konnect/project.json only after
+  datasheet review and explicit human approval.
+verifiedRules: []
+processRules:
+- id: prefer-global-lib
+  rule: 'Use global: library symbols and footprints for LCSC parts where possible.'
+  status: policy
+- id: dump-before-review
+  rule: Re-run dump-design-context after major schematic edits before system review.
+  status: policy
+observations:
+- id: ic-mot1
+  kind: component_selection
+  observed: MOT1 = Vibration Motor (LCSC —)
+  source: /
+  confidence: medium
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-tv2
+  kind: component_selection
+  observed: TV2 = SRV05-4-P-T7 (LCSC C85364)
+  source: /
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-tv3
+  kind: component_selection
+  observed: TV3 = SRV05-4-P-T7 (LCSC C85364)
+  source: /
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u5
+  kind: component_selection
+  observed: U5 = IS31FL3236A-QFLS2-TR (LCSC C246443)
+  source: /
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u7
+  kind: component_selection
+  observed: U7 = IS31FL3236A-QFLS2-TR (LCSC C246443)
+  source: /
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+- id: ic-u9
+  kind: component_selection
+  observed: U9 = X096-2864KSWPG01-H30 (LCSC C18723026)
+  source: /
+  confidence: high
+  status: unverified
+  validateBeforePromoting:
+  - datasheet typical application
+  - JLC stock and footprint
+openQuestionIds:
+- placeholder-J1
+- placeholder-J2
+- missing-lcsc-MOT1
+- placeholder-SW1
+- placeholder-SW3
+- placeholder-TP14
+- placeholder-TP16
+- placeholder-TP21
+- auto-net-names
+- explicit-nc-pins

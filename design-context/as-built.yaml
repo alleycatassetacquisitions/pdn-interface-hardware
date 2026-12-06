@@ -1,0 +1,2630 @@
+manifest:
+  kind: design-context-dump
+  status: as-built
+  epistemicStatus: observation_not_requirement
+  generatedAt: '2026-12-06T14:30:37Z'
+  rootSchematic: /home/cyonic/projects/alleycat/hardware/pdn-interface-hardware/pdn-interface-hardware.kicad_sch
+  projectDir: /home/cyonic/projects/alleycat/hardware/pdn-interface-hardware
+  sourceTool: dump_design_context.py
+  connectivitySource: kicad-cli sch export netlist (kicadxml)
+  files:
+    asBuilt: as-built.yaml
+    systemMap: system-map.md
+    openQuestions: open-questions.md
+    designRulesDraft: design-rules-draft.yaml
+  promotionPolicy: Do not treat this dump as requirements. Use open-questions.md to
+    drive review. Only move validated findings into Konnect design rules.
+hierarchy: []
+sheets:
+- number: '1'
+  name: /
+  source: pdn-interface-hardware.kicad_sch
+majorIcs:
+- reference: MOT1
+  value: Vibration Motor
+  lcsc: —
+  sheet: /
+- reference: TV2
+  value: SRV05-4-P-T7
+  lcsc: C85364
+  sheet: /
+- reference: TV3
+  value: SRV05-4-P-T7
+  lcsc: C85364
+  sheet: /
+- reference: U5
+  value: IS31FL3236A-QFLS2-TR
+  lcsc: C246443
+  sheet: /
+- reference: U7
+  value: IS31FL3236A-QFLS2-TR
+  lcsc: C246443
+  sheet: /
+- reference: U9
+  value: X096-2864KSWPG01-H30
+  lcsc: C18723026
+  sheet: /
+components:
+- reference: C1P1
+  value: 1 uF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C52923
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C2P2
+  value: 1 uF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C52923
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C18
+  value: 10 uF
+  libId: Device:C
+  footprint: global:C0805
+  lcsc: C15850
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C19
+  value: 100 nF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C307331
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C20
+  value: 10 uF
+  libId: Device:C
+  footprint: global:C0805
+  lcsc: C15850
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C21
+  value: 100 nF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C307331
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C26
+  value: 1 uF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C52923
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: CN1
+  value: DF40C-50DS-0.4V
+  libId: global:DF40C-50DS-0.4V
+  footprint: global:CONN-SMD_DF40C-50DS-0.4V51
+  lcsc: C424646
+  datasheet: https://www.lcsc.com/datasheet/C424646.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C_Motor1
+  value: 100 nF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C307331
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C_VCC1
+  value: 100 nF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C307331
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C_VCC2
+  value: 4.7 uF
+  libId: Device:C
+  footprint: global:C0805
+  lcsc: C1779
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C_VCOMH1
+  value: 4.7 uF
+  libId: Device:C
+  footprint: global:C0805
+  lcsc: C1779
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C_VDD1
+  value: 100 nF
+  libId: Device:C
+  footprint: global:C0402
+  lcsc: C307331
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: C_VDD2
+  value: 4.7 uF
+  libId: Device:C
+  footprint: global:C0805
+  lcsc: C1779
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: D5
+  value: D_Schottky
+  libId: Device:D_Schottky
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: J1
+  value: AudioJack5
+  libId: Connector_Audio:AudioJack5
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: true
+  isMajorIc: false
+- reference: J2
+  value: AudioJack5
+  libId: Connector_Audio:AudioJack5
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: true
+  isMajorIc: false
+- reference: LED1
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED2
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED3
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED4
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED5
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED6
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED7
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED8
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED9
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED10
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED11
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED12
+  value: NH-Z1921RGBA-SG
+  libId: global:NH-Z1921RGBA-SG
+  footprint: global:LED-ARRAY-SMD_4P-L2.2-W2.1-BR-RD
+  lcsc: C2874118
+  datasheet: https://www.lcsc.com/datasheet/C2874118.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED13
+  value: LED_ARGB
+  libId: global:FM-3510RGBA-SG
+  footprint: global:LED-SMD_FM-3510RGBA-SG
+  lcsc: C727903
+  datasheet: https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-FM-3510RGBA-SG_C727903.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED14
+  value: LED_ARGB
+  libId: global:FM-3510RGBA-SG
+  footprint: global:LED-SMD_FM-3510RGBA-SG
+  lcsc: C727903
+  datasheet: https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-FM-3510RGBA-SG_C727903.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED15
+  value: LED_ARGB
+  libId: global:FM-3510RGBA-SG
+  footprint: global:LED-SMD_FM-3510RGBA-SG
+  lcsc: C727903
+  datasheet: https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-FM-3510RGBA-SG_C727903.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED16
+  value: LED_ARGB
+  libId: global:FM-3510RGBA-SG
+  footprint: global:LED-SMD_FM-3510RGBA-SG
+  lcsc: C727903
+  datasheet: https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-FM-3510RGBA-SG_C727903.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED17
+  value: LED_ARGB
+  libId: global:FM-3510RGBA-SG
+  footprint: global:LED-SMD_FM-3510RGBA-SG
+  lcsc: C727903
+  datasheet: https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-FM-3510RGBA-SG_C727903.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED18
+  value: LED_ARGB
+  libId: global:FM-3510RGBA-SG
+  footprint: global:LED-SMD_FM-3510RGBA-SG
+  lcsc: C727903
+  datasheet: https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-FM-3510RGBA-SG_C727903.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: LED19
+  value: LED_ARGB
+  libId: global:FM-3510RGBA-SG
+  footprint: global:LED-SMD_FM-3510RGBA-SG
+  lcsc: C727903
+  datasheet: https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-FM-3510RGBA-SG_C727903.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: MOT1
+  value: Vibration Motor
+  libId: global:LCM1027A2445F
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: true
+- reference: Q2
+  value: BJT 2222A
+  libId: global:MMBT2222A_C916372
+  footprint: global:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+  lcsc: C916372
+  datasheet: https://lcsc.com/product-detail/Transistors-NPN-PNP_JSMSEMI-MMBT2222A_C916372.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R3
+  value: 100k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25741
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R24
+  value: 3.3k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25890
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R26
+  value: 3.3k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25890
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R29
+  value: 620k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C137952
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R30
+  value: 10k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25744
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R31
+  value: 1.2k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25862
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R32
+  value: 10k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25744
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R33
+  value: 4.7k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25900
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R34
+  value: 4.7k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25900
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R35
+  value: 4.7k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25900
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R37
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R38
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R39
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R40
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R41
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R42
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R43
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R44
+  value: '470'
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25117
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R45
+  value: 10k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25744
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: R46
+  value: 10k
+  libId: Device:R
+  footprint: global:R0402
+  lcsc: C25744
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: false
+- reference: SW1
+  value: Primary Button
+  libId: Switch:SW_SPST
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: true
+  isMajorIc: false
+- reference: SW3
+  value: Secondary Button
+  libId: Switch:SW_SPST
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: true
+  isMajorIc: false
+- reference: TP14
+  value: TP_CS
+  libId: Connector:TestPoint
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: true
+  isMajorIc: false
+- reference: TP16
+  value: TP_MOTOR
+  libId: Connector:TestPoint
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: true
+  isMajorIc: false
+- reference: TP21
+  value: TP_LED_OFF
+  libId: Connector:TestPoint
+  footprint: ''
+  lcsc: ''
+  datasheet: ''
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: true
+  isMajorIc: false
+- reference: TV2
+  value: SRV05-4-P-T7
+  libId: global:SRV05-4-P-T7
+  footprint: global:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR
+  lcsc: C85364
+  datasheet: https://lcsc.com/product-detail/TVS_SRV05-4-P-T7_C85364.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: true
+- reference: TV3
+  value: SRV05-4-P-T7
+  libId: global:SRV05-4-P-T7
+  footprint: global:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR
+  lcsc: C85364
+  datasheet: https://lcsc.com/product-detail/TVS_SRV05-4-P-T7_C85364.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: true
+- reference: U5
+  value: IS31FL3236A-QFLS2-TR
+  libId: global:IS31FL3236A-QFLS2-TR
+  footprint: global:QFN-44_L5.0-W5.0-P0.40-BL-EP
+  lcsc: C246443
+  datasheet: https://lcsc.com/product-detail/Others_Integrated-Silicon-Solution_IS31FL3236A-QFLS2-TR_Integrated-Silicon-Solution-ISSI-IS31FL3236A-QFLS2-TR_C246443.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: true
+- reference: U7
+  value: IS31FL3236A-QFLS2-TR
+  libId: global:IS31FL3236A-QFLS2-TR
+  footprint: global:QFN-44_L5.0-W5.0-P0.40-BL-EP
+  lcsc: C246443
+  datasheet: https://lcsc.com/product-detail/Others_Integrated-Silicon-Solution_IS31FL3236A-QFLS2-TR_Integrated-Silicon-Solution-ISSI-IS31FL3236A-QFLS2-TR_C246443.html
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: true
+- reference: U9
+  value: X096-2864KSWPG01-H30
+  libId: global:X096-2864KSWPG01-H30
+  footprint: global:OLED-SMD_X096-2864KSWPG01-H30
+  lcsc: C18723026
+  datasheet: kicad-embed://ssd1315.pdf
+  sheet: /
+  sheetFile: pdn-interface-hardware.kicad_sch
+  isGeneric: false
+  isMajorIc: true
+nets:
+- name: +3V3
+  code: '1'
+  nodes:
+  - reference: C_Motor1
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VDD1
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VDD2
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: D5
+    pin: '1'
+    pinFunction: K_1
+    pinType: passive
+  - reference: MOT1
+    pin: '2'
+    pinFunction: +_2
+    pinType: passive
+  - reference: R30
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: R32
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R33
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: R34
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: R35
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: R45
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: R46
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '9'
+    pinFunction: VDD_9
+    pinType: power_in
+- name: /BT_PRIM
+  code: '2'
+  nodes:
+  - reference: R30
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: SW1
+    pin: '1'
+    pinFunction: A_1
+    pinType: passive
+- name: /BT_SEC
+  code: '3'
+  nodes:
+  - reference: R32
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: SW3
+    pin: '1'
+    pinFunction: A_1
+    pinType: passive
+- name: /CS
+  code: '4'
+  nodes:
+  - reference: R33
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: TP14
+    pin: '1'
+    pinFunction: '1_1'
+    pinType: passive
+  - reference: U9
+    pin: '13'
+    pinFunction: ~{CS}_13
+    pinType: input
+- name: /DC
+  code: '5'
+  nodes:
+  - reference: R35
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '15'
+    pinFunction: D/~{C}_15
+    pinType: input
+- name: /I2C_SCL
+  code: '6'
+  nodes:
+  - reference: U5
+    pin: '42'
+    pinFunction: SCL_42
+    pinType: bidirectional
+  - reference: U7
+    pin: '42'
+    pinFunction: SCL_42
+    pinType: bidirectional
+- name: /I2C_SDA
+  code: '7'
+  nodes:
+  - reference: U5
+    pin: '41'
+    pinFunction: SDA_41
+    pinType: bidirectional
+  - reference: U7
+    pin: '41'
+    pinFunction: SDA_41
+    pinType: bidirectional
+- name: /J1R1
+  code: '8'
+  nodes:
+  - reference: J1
+    pin: R1
+    pinFunction: ''
+    pinType: passive
+  - reference: R38
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R38
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV3
+    pin: '1'
+    pinFunction: '1_1'
+    pinType: input
+- name: /J1R2
+  code: '9'
+  nodes:
+  - reference: J1
+    pin: R2
+    pinFunction: ''
+    pinType: passive
+  - reference: R39
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R39
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV3
+    pin: '6'
+    pinFunction: '6_6'
+    pinType: input
+- name: /J1R3
+  code: '10'
+  nodes:
+  - reference: J1
+    pin: R3
+    pinFunction: ''
+    pinType: passive
+  - reference: R40
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R40
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV3
+    pin: '4'
+    pinFunction: '4_4'
+    pinType: input
+- name: /J1T
+  code: '11'
+  nodes:
+  - reference: J1
+    pin: T
+    pinFunction: ''
+    pinType: passive
+  - reference: R37
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R37
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV3
+    pin: '3'
+    pinFunction: '3_3'
+    pinType: input
+- name: /J2R1
+  code: '12'
+  nodes:
+  - reference: J2
+    pin: R1
+    pinFunction: ''
+    pinType: passive
+  - reference: R42
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R42
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV2
+    pin: '1'
+    pinFunction: '1_1'
+    pinType: input
+- name: /J2R2
+  code: '13'
+  nodes:
+  - reference: J2
+    pin: R2
+    pinFunction: ''
+    pinType: passive
+  - reference: R43
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R43
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV2
+    pin: '6'
+    pinFunction: '6_6'
+    pinType: input
+- name: /J2R3
+  code: '14'
+  nodes:
+  - reference: J2
+    pin: R3
+    pinFunction: ''
+    pinType: passive
+  - reference: R44
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R44
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV2
+    pin: '4'
+    pinFunction: '4_4'
+    pinType: input
+- name: /J2T
+  code: '15'
+  nodes:
+  - reference: J2
+    pin: T
+    pinFunction: ''
+    pinType: passive
+  - reference: R41
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R41
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV2
+    pin: '3'
+    pinFunction: '3_3'
+    pinType: input
+- name: /LED_OFF
+  code: '16'
+  nodes:
+  - reference: R3
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: TP21
+    pin: '1'
+    pinFunction: '1_1'
+    pinType: passive
+  - reference: U5
+    pin: '36'
+    pinFunction: SDB_36
+    pinType: input
+  - reference: U7
+    pin: '36'
+    pinFunction: SDB_36
+    pinType: input
+- name: /RESET
+  code: '17'
+  nodes:
+  - reference: R34
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '14'
+    pinFunction: ~{RES}_14
+    pinType: input
+- name: /SCLK
+  code: '18'
+  nodes:
+  - reference: U9
+    pin: '18'
+    pinFunction: D0_18
+    pinType: input
+- name: /SDIN
+  code: '19'
+  nodes:
+  - reference: U9
+    pin: '19'
+    pinFunction: D1_19
+    pinType: input
+- name: /VIB_MOTOR
+  code: '20'
+  nodes:
+  - reference: R31
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: TP16
+    pin: '1'
+    pinFunction: '1_1'
+    pinType: passive
+- name: GND
+  code: '21'
+  nodes:
+  - reference: C18
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C19
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C20
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C21
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C26
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VCC1
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VCC2
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VCOMH1
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VDD1
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VDD2
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: J1
+    pin: S
+    pinFunction: ''
+    pinType: passive
+  - reference: J2
+    pin: S
+    pinFunction: ''
+    pinType: passive
+  - reference: Q2
+    pin: '2'
+    pinFunction: E_2
+    pinType: passive
+  - reference: R24
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R26
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R29
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: R3
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: SW1
+    pin: '2'
+    pinFunction: B_2
+    pinType: passive
+  - reference: SW3
+    pin: '2'
+    pinFunction: B_2
+    pinType: passive
+  - reference: TV2
+    pin: '2'
+    pinFunction: '2_2'
+    pinType: input
+  - reference: TV3
+    pin: '2'
+    pinFunction: '2_2'
+    pinType: input
+  - reference: U5
+    pin: '17'
+    pinFunction: GND_17
+    pinType: power_in
+  - reference: U5
+    pin: '37'
+    pinFunction: AD_37
+    pinType: input
+  - reference: U5
+    pin: '39'
+    pinFunction: GND_39
+    pinType: power_in
+  - reference: U5
+    pin: '45'
+    pinFunction: EPAD_45
+    pinType: power_in
+  - reference: U7
+    pin: '17'
+    pinFunction: GND_17
+    pinType: power_in
+  - reference: U7
+    pin: '39'
+    pinFunction: GND_39
+    pinType: power_in
+  - reference: U7
+    pin: '45'
+    pinFunction: EPAD_45
+    pinType: power_in
+  - reference: U9
+    pin: '1'
+    pinFunction: NC(GND)_1
+    pinType: power_in
+  - reference: U9
+    pin: '10'
+    pinFunction: BS0_10
+    pinType: input
+  - reference: U9
+    pin: '11'
+    pinFunction: BS1_11
+    pinType: input
+  - reference: U9
+    pin: '12'
+    pinFunction: BS2_12
+    pinType: input
+  - reference: U9
+    pin: '16'
+    pinFunction: R/~{W}_16
+    pinType: input
+  - reference: U9
+    pin: '17'
+    pinFunction: E/~{RD}_17
+    pinType: input
+  - reference: U9
+    pin: '21'
+    pinFunction: D3_21
+    pinType: passive
+  - reference: U9
+    pin: '22'
+    pinFunction: D4_22
+    pinType: passive
+  - reference: U9
+    pin: '23'
+    pinFunction: D5_23
+    pinType: passive
+  - reference: U9
+    pin: '24'
+    pinFunction: D6_24
+    pinType: passive
+  - reference: U9
+    pin: '25'
+    pinFunction: D7_25
+    pinType: passive
+  - reference: U9
+    pin: '29'
+    pinFunction: VLSS_29
+    pinType: power_in
+  - reference: U9
+    pin: '30'
+    pinFunction: NC(GND)_30
+    pinType: power_in
+  - reference: U9
+    pin: '8'
+    pinFunction: VSS_8
+    pinType: power_in
+- name: Net-(D5-A)
+  code: '22'
+  nodes:
+  - reference: C_Motor1
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: D5
+    pin: '2'
+    pinFunction: A_2
+    pinType: passive
+  - reference: MOT1
+    pin: '1'
+    pinFunction: -_1
+    pinType: passive
+  - reference: Q2
+    pin: '3'
+    pinFunction: C_3
+    pinType: passive
+- name: Net-(Q2-B)
+  code: '23'
+  nodes:
+  - reference: Q2
+    pin: '1'
+    pinFunction: B_1
+    pinType: input
+  - reference: R31
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+- name: Net-(R45-Pad1)
+  code: '24'
+  nodes:
+  - reference: R45
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV2
+    pin: '5'
+    pinFunction: '5_5'
+    pinType: input
+- name: Net-(R46-Pad1)
+  code: '25'
+  nodes:
+  - reference: R46
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: TV3
+    pin: '5'
+    pinFunction: '5_5'
+    pinType: input
+- name: Net-(U5-OUT1)
+  code: '26'
+  nodes:
+  - reference: LED1
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '43'
+    pinFunction: OUT1_43
+    pinType: output
+- name: Net-(U5-OUT2)
+  code: '27'
+  nodes:
+  - reference: LED1
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '44'
+    pinFunction: OUT2_44
+    pinType: output
+- name: Net-(U5-OUT3)
+  code: '28'
+  nodes:
+  - reference: LED1
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '1'
+    pinFunction: OUT3_1
+    pinType: output
+- name: Net-(U5-OUT4)
+  code: '29'
+  nodes:
+  - reference: LED2
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '2'
+    pinFunction: OUT4_2
+    pinType: output
+- name: Net-(U5-OUT5)
+  code: '30'
+  nodes:
+  - reference: LED2
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '3'
+    pinFunction: OUT5_3
+    pinType: output
+- name: Net-(U5-OUT6)
+  code: '31'
+  nodes:
+  - reference: LED2
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '4'
+    pinFunction: OUT6_4
+    pinType: output
+- name: Net-(U5-OUT7)
+  code: '32'
+  nodes:
+  - reference: LED3
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '5'
+    pinFunction: OUT7_5
+    pinType: output
+- name: Net-(U5-OUT8)
+  code: '33'
+  nodes:
+  - reference: LED3
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '6'
+    pinFunction: OUT8_6
+    pinType: output
+- name: Net-(U5-OUT9)
+  code: '34'
+  nodes:
+  - reference: LED3
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '7'
+    pinFunction: OUT9_7
+    pinType: output
+- name: Net-(U5-OUT10)
+  code: '35'
+  nodes:
+  - reference: LED4
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '8'
+    pinFunction: OUT10_8
+    pinType: output
+- name: Net-(U5-OUT11)
+  code: '36'
+  nodes:
+  - reference: LED4
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '9'
+    pinFunction: OUT11_9
+    pinType: output
+- name: Net-(U5-OUT12)
+  code: '37'
+  nodes:
+  - reference: LED4
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '10'
+    pinFunction: OUT12_10
+    pinType: output
+- name: Net-(U5-OUT13)
+  code: '38'
+  nodes:
+  - reference: LED5
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '11'
+    pinFunction: OUT13_11
+    pinType: output
+- name: Net-(U5-OUT14)
+  code: '39'
+  nodes:
+  - reference: LED5
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '12'
+    pinFunction: OUT14_12
+    pinType: output
+- name: Net-(U5-OUT15)
+  code: '40'
+  nodes:
+  - reference: LED5
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '13'
+    pinFunction: OUT15_13
+    pinType: output
+- name: Net-(U5-OUT16)
+  code: '41'
+  nodes:
+  - reference: LED6
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '14'
+    pinFunction: OUT16_14
+    pinType: output
+- name: Net-(U5-OUT17)
+  code: '42'
+  nodes:
+  - reference: LED6
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '15'
+    pinFunction: OUT17_15
+    pinType: output
+- name: Net-(U5-OUT18)
+  code: '43'
+  nodes:
+  - reference: LED6
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '16'
+    pinFunction: OUT18_16
+    pinType: output
+- name: Net-(U5-OUT19)
+  code: '44'
+  nodes:
+  - reference: LED7
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '18'
+    pinFunction: OUT19_18
+    pinType: output
+- name: Net-(U5-OUT20)
+  code: '45'
+  nodes:
+  - reference: LED7
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '19'
+    pinFunction: OUT20_19
+    pinType: output
+- name: Net-(U5-OUT21)
+  code: '46'
+  nodes:
+  - reference: LED7
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '20'
+    pinFunction: OUT21_20
+    pinType: output
+- name: Net-(U5-OUT22)
+  code: '47'
+  nodes:
+  - reference: LED8
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '21'
+    pinFunction: OUT22_21
+    pinType: output
+- name: Net-(U5-OUT23)
+  code: '48'
+  nodes:
+  - reference: LED8
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '22'
+    pinFunction: OUT23_22
+    pinType: output
+- name: Net-(U5-OUT24)
+  code: '49'
+  nodes:
+  - reference: LED8
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '23'
+    pinFunction: OUT24_23
+    pinType: output
+- name: Net-(U5-OUT25)
+  code: '50'
+  nodes:
+  - reference: LED9
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '24'
+    pinFunction: OUT25_24
+    pinType: output
+- name: Net-(U5-OUT26)
+  code: '51'
+  nodes:
+  - reference: LED9
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '25'
+    pinFunction: OUT26_25
+    pinType: output
+- name: Net-(U5-OUT27)
+  code: '52'
+  nodes:
+  - reference: LED9
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '26'
+    pinFunction: OUT27_26
+    pinType: output
+- name: Net-(U5-OUT28)
+  code: '53'
+  nodes:
+  - reference: LED10
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '27'
+    pinFunction: OUT28_27
+    pinType: output
+- name: Net-(U5-OUT29)
+  code: '54'
+  nodes:
+  - reference: LED10
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '28'
+    pinFunction: OUT29_28
+    pinType: output
+- name: Net-(U5-OUT30)
+  code: '55'
+  nodes:
+  - reference: LED10
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '29'
+    pinFunction: OUT30_29
+    pinType: output
+- name: Net-(U5-OUT31)
+  code: '56'
+  nodes:
+  - reference: LED11
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '30'
+    pinFunction: OUT31_30
+    pinType: output
+- name: Net-(U5-OUT32)
+  code: '57'
+  nodes:
+  - reference: LED11
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '31'
+    pinFunction: OUT32_31
+    pinType: output
+- name: Net-(U5-OUT33)
+  code: '58'
+  nodes:
+  - reference: LED11
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '32'
+    pinFunction: OUT33_32
+    pinType: output
+- name: Net-(U5-OUT34)
+  code: '59'
+  nodes:
+  - reference: LED12
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '33'
+    pinFunction: OUT34_33
+    pinType: output
+- name: Net-(U5-OUT35)
+  code: '60'
+  nodes:
+  - reference: LED12
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '34'
+    pinFunction: OUT35_34
+    pinType: output
+- name: Net-(U5-OUT36)
+  code: '61'
+  nodes:
+  - reference: LED12
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '35'
+    pinFunction: OUT36_35
+    pinType: output
+- name: Net-(U5-R-EXT)
+  code: '62'
+  nodes:
+  - reference: R24
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '40'
+    pinFunction: R-EXT_40
+    pinType: passive
+- name: Net-(U7-OUT1)
+  code: '63'
+  nodes:
+  - reference: LED13
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '43'
+    pinFunction: OUT1_43
+    pinType: output
+- name: Net-(U7-OUT2)
+  code: '64'
+  nodes:
+  - reference: LED13
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '44'
+    pinFunction: OUT2_44
+    pinType: output
+- name: Net-(U7-OUT3)
+  code: '65'
+  nodes:
+  - reference: LED13
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '1'
+    pinFunction: OUT3_1
+    pinType: output
+- name: Net-(U7-OUT4)
+  code: '66'
+  nodes:
+  - reference: LED14
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '2'
+    pinFunction: OUT4_2
+    pinType: output
+- name: Net-(U7-OUT5)
+  code: '67'
+  nodes:
+  - reference: LED14
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '3'
+    pinFunction: OUT5_3
+    pinType: output
+- name: Net-(U7-OUT6)
+  code: '68'
+  nodes:
+  - reference: LED14
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '4'
+    pinFunction: OUT6_4
+    pinType: output
+- name: Net-(U7-OUT7)
+  code: '69'
+  nodes:
+  - reference: LED15
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '5'
+    pinFunction: OUT7_5
+    pinType: output
+- name: Net-(U7-OUT8)
+  code: '70'
+  nodes:
+  - reference: LED15
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '6'
+    pinFunction: OUT8_6
+    pinType: output
+- name: Net-(U7-OUT9)
+  code: '71'
+  nodes:
+  - reference: LED15
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '7'
+    pinFunction: OUT9_7
+    pinType: output
+- name: Net-(U7-OUT10)
+  code: '72'
+  nodes:
+  - reference: LED16
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '8'
+    pinFunction: OUT10_8
+    pinType: output
+- name: Net-(U7-OUT11)
+  code: '73'
+  nodes:
+  - reference: LED16
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '9'
+    pinFunction: OUT11_9
+    pinType: output
+- name: Net-(U7-OUT12)
+  code: '74'
+  nodes:
+  - reference: LED16
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '10'
+    pinFunction: OUT12_10
+    pinType: output
+- name: Net-(U7-OUT13)
+  code: '75'
+  nodes:
+  - reference: LED17
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '11'
+    pinFunction: OUT13_11
+    pinType: output
+- name: Net-(U7-OUT14)
+  code: '76'
+  nodes:
+  - reference: LED17
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '12'
+    pinFunction: OUT14_12
+    pinType: output
+- name: Net-(U7-OUT15)
+  code: '77'
+  nodes:
+  - reference: LED17
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '13'
+    pinFunction: OUT15_13
+    pinType: output
+- name: Net-(U7-OUT16)
+  code: '78'
+  nodes:
+  - reference: LED18
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '14'
+    pinFunction: OUT16_14
+    pinType: output
+- name: Net-(U7-OUT17)
+  code: '79'
+  nodes:
+  - reference: LED18
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '15'
+    pinFunction: OUT17_15
+    pinType: output
+- name: Net-(U7-OUT18)
+  code: '80'
+  nodes:
+  - reference: LED18
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '16'
+    pinFunction: OUT18_16
+    pinType: output
+- name: Net-(U7-OUT19)
+  code: '81'
+  nodes:
+  - reference: LED19
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '18'
+    pinFunction: OUT19_18
+    pinType: output
+- name: Net-(U7-OUT20)
+  code: '82'
+  nodes:
+  - reference: LED19
+    pin: '3'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '19'
+    pinFunction: OUT20_19
+    pinType: output
+- name: Net-(U7-OUT21)
+  code: '83'
+  nodes:
+  - reference: LED19
+    pin: '4'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '20'
+    pinFunction: OUT21_20
+    pinType: output
+- name: Net-(U7-R-EXT)
+  code: '84'
+  nodes:
+  - reference: R26
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U7
+    pin: '40'
+    pinFunction: R-EXT_40
+    pinType: passive
+- name: Net-(U9-C1N)
+  code: '85'
+  nodes:
+  - reference: C1P1
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '5'
+    pinFunction: C1N_5
+    pinType: passive
+- name: Net-(U9-C1P)
+  code: '86'
+  nodes:
+  - reference: C1P1
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '4'
+    pinFunction: C1P_4
+    pinType: passive
+- name: Net-(U9-C2N)
+  code: '87'
+  nodes:
+  - reference: C2P2
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '3'
+    pinFunction: C2N_3
+    pinType: passive
+- name: Net-(U9-C2P)
+  code: '88'
+  nodes:
+  - reference: C2P2
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '2'
+    pinFunction: C2P_2
+    pinType: passive
+- name: Net-(U9-IREF)
+  code: '89'
+  nodes:
+  - reference: R29
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '26'
+    pinFunction: IREF_26
+    pinType: passive
+- name: Net-(U9-VCC)
+  code: '90'
+  nodes:
+  - reference: C_VCC1
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: C_VCC2
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '28'
+    pinFunction: VCC_28
+    pinType: passive
+- name: Net-(U9-VCOMH)
+  code: '91'
+  nodes:
+  - reference: C_VCOMH1
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U9
+    pin: '27'
+    pinFunction: VCOMH_27
+    pinType: passive
+- name: VCC
+  code: '92'
+  nodes:
+  - reference: C18
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: C19
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: C20
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: C21
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: C26
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED1
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED10
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED11
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED12
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED13
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED14
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED15
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED16
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED17
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED18
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED19
+    pin: '2'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED2
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED3
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED4
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED5
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED6
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED7
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED8
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: LED9
+    pin: '1'
+    pinFunction: ''
+    pinType: passive
+  - reference: U5
+    pin: '38'
+    pinFunction: VCC_38
+    pinType: power_in
+  - reference: U7
+    pin: '37'
+    pinFunction: AD_37
+    pinType: input
+  - reference: U7
+    pin: '38'
+    pinFunction: VCC_38
+    pinType: power_in
+  - reference: U9
+    pin: '6'
+    pinFunction: VBAT_6
+    pinType: power_in
+- name: unconnected-(CN1-Pad1)
+  code: '93'
+  nodes:
+  - reference: CN1
+    pin: '1'
+    pinFunction: '1_1'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad2)
+  code: '94'
+  nodes:
+  - reference: CN1
+    pin: '2'
+    pinFunction: '2_2'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad3)
+  code: '95'
+  nodes:
+  - reference: CN1
+    pin: '3'
+    pinFunction: '3_3'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad4)
+  code: '96'
+  nodes:
+  - reference: CN1
+    pin: '4'
+    pinFunction: '4_4'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad5)
+  code: '97'
+  nodes:
+  - reference: CN1
+    pin: '5'
+    pinFunction: '5_5'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad6)
+  code: '98'
+  nodes:
+  - reference: CN1
+    pin: '6'
+    pinFunction: '6_6'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad7)
+  code: '99'
+  nodes:
+  - reference: CN1
+    pin: '7'
+    pinFunction: '7_7'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad8)
+  code: '100'
+  nodes:
+  - reference: CN1
+    pin: '8'
+    pinFunction: '8_8'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad9)
+  code: '101'
+  nodes:
+  - reference: CN1
+    pin: '9'
+    pinFunction: '9_9'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad10)
+  code: '102'
+  nodes:
+  - reference: CN1
+    pin: '10'
+    pinFunction: '10_10'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad11)
+  code: '103'
+  nodes:
+  - reference: CN1
+    pin: '11'
+    pinFunction: '11_11'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad12)
+  code: '104'
+  nodes:
+  - reference: CN1
+    pin: '12'
+    pinFunction: '12_12'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad13)
+  code: '105'
+  nodes:
+  - reference: CN1
+    pin: '13'
+    pinFunction: '13_13'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad14)
+  code: '106'
+  nodes:
+  - reference: CN1
+    pin: '14'
+    pinFunction: '14_14'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad15)
+  code: '107'
+  nodes:
+  - reference: CN1
+    pin: '15'
+    pinFunction: '15_15'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad16)
+  code: '108'
+  nodes:
+  - reference: CN1
+    pin: '16'
+    pinFunction: '16_16'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad17)
+  code: '109'
+  nodes:
+  - reference: CN1
+    pin: '17'
+    pinFunction: '17_17'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad18)
+  code: '110'
+  nodes:
+  - reference: CN1
+    pin: '18'
+    pinFunction: '18_18'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad19)
+  code: '111'
+  nodes:
+  - reference: CN1
+    pin: '19'
+    pinFunction: '19_19'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad20)
+  code: '112'
+  nodes:
+  - reference: CN1
+    pin: '20'
+    pinFunction: '20_20'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad21)
+  code: '113'
+  nodes:
+  - reference: CN1
+    pin: '21'
+    pinFunction: '21_21'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad22)
+  code: '114'
+  nodes:
+  - reference: CN1
+    pin: '22'
+    pinFunction: '22_22'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad23)
+  code: '115'
+  nodes:
+  - reference: CN1
+    pin: '23'
+    pinFunction: '23_23'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad24)
+  code: '116'
+  nodes:
+  - reference: CN1
+    pin: '24'
+    pinFunction: '24_24'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad25)
+  code: '117'
+  nodes:
+  - reference: CN1
+    pin: '25'
+    pinFunction: '25_25'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad26)
+  code: '118'
+  nodes:
+  - reference: CN1
+    pin: '26'
+    pinFunction: '26_26'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad27)
+  code: '119'
+  nodes:
+  - reference: CN1
+    pin: '27'
+    pinFunction: '27_27'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad28)
+  code: '120'
+  nodes:
+  - reference: CN1
+    pin: '28'
+    pinFunction: '28_28'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad29)
+  code: '121'
+  nodes:
+  - reference: CN1
+    pin: '29'
+    pinFunction: '29_29'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad30)
+  code: '122'
+  nodes:
+  - reference: CN1
+    pin: '30'
+    pinFunction: '30_30'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad31)
+  code: '123'
+  nodes:
+  - reference: CN1
+    pin: '31'
+    pinFunction: '31_31'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad32)
+  code: '124'
+  nodes:
+  - reference: CN1
+    pin: '32'
+    pinFunction: '32_32'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad33)
+  code: '125'
+  nodes:
+  - reference: CN1
+    pin: '33'
+    pinFunction: '33_33'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad34)
+  code: '126'
+  nodes:
+  - reference: CN1
+    pin: '34'
+    pinFunction: '34_34'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad35)
+  code: '127'
+  nodes:
+  - reference: CN1
+    pin: '35'
+    pinFunction: '35_35'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad36)
+  code: '128'
+  nodes:
+  - reference: CN1
+    pin: '36'
+    pinFunction: '36_36'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad37)
+  code: '129'
+  nodes:
+  - reference: CN1
+    pin: '37'
+    pinFunction: '37_37'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad38)
+  code: '130'
+  nodes:
+  - reference: CN1
+    pin: '38'
+    pinFunction: '38_38'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad39)
+  code: '131'
+  nodes:
+  - reference: CN1
+    pin: '39'
+    pinFunction: '39_39'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad40)
+  code: '132'
+  nodes:
+  - reference: CN1
+    pin: '40'
+    pinFunction: '40_40'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad41)
+  code: '133'
+  nodes:
+  - reference: CN1
+    pin: '41'
+    pinFunction: '41_41'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad42)
+  code: '134'
+  nodes:
+  - reference: CN1
+    pin: '42'
+    pinFunction: '42_42'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad43)
+  code: '135'
+  nodes:
+  - reference: CN1
+    pin: '43'
+    pinFunction: '43_43'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad44)
+  code: '136'
+  nodes:
+  - reference: CN1
+    pin: '44'
+    pinFunction: '44_44'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad45)
+  code: '137'
+  nodes:
+  - reference: CN1
+    pin: '45'
+    pinFunction: '45_45'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad46)
+  code: '138'
+  nodes:
+  - reference: CN1
+    pin: '46'
+    pinFunction: '46_46'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad47)
+  code: '139'
+  nodes:
+  - reference: CN1
+    pin: '47'
+    pinFunction: '47_47'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad48)
+  code: '140'
+  nodes:
+  - reference: CN1
+    pin: '48'
+    pinFunction: '48_48'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad49)
+  code: '141'
+  nodes:
+  - reference: CN1
+    pin: '49'
+    pinFunction: '49_49'
+    pinType: unspecified
+- name: unconnected-(CN1-Pad50)
+  code: '142'
+  nodes:
+  - reference: CN1
+    pin: '50'
+    pinFunction: '50_50'
+    pinType: unspecified
+- name: unconnected-(U7-OUT22-Pad21)
+  code: '143'
+  nodes:
+  - reference: U7
+    pin: '21'
+    pinFunction: OUT22_21
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT23-Pad22)
+  code: '144'
+  nodes:
+  - reference: U7
+    pin: '22'
+    pinFunction: OUT23_22
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT24-Pad23)
+  code: '145'
+  nodes:
+  - reference: U7
+    pin: '23'
+    pinFunction: OUT24_23
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT25-Pad24)
+  code: '146'
+  nodes:
+  - reference: U7
+    pin: '24'
+    pinFunction: OUT25_24
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT26-Pad25)
+  code: '147'
+  nodes:
+  - reference: U7
+    pin: '25'
+    pinFunction: OUT26_25
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT27-Pad26)
+  code: '148'
+  nodes:
+  - reference: U7
+    pin: '26'
+    pinFunction: OUT27_26
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT28-Pad27)
+  code: '149'
+  nodes:
+  - reference: U7
+    pin: '27'
+    pinFunction: OUT28_27
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT29-Pad28)
+  code: '150'
+  nodes:
+  - reference: U7
+    pin: '28'
+    pinFunction: OUT29_28
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT30-Pad29)
+  code: '151'
+  nodes:
+  - reference: U7
+    pin: '29'
+    pinFunction: OUT30_29
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT31-Pad30)
+  code: '152'
+  nodes:
+  - reference: U7
+    pin: '30'
+    pinFunction: OUT31_30
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT32-Pad31)
+  code: '153'
+  nodes:
+  - reference: U7
+    pin: '31'
+    pinFunction: OUT32_31
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT33-Pad32)
+  code: '154'
+  nodes:
+  - reference: U7
+    pin: '32'
+    pinFunction: OUT33_32
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT34-Pad33)
+  code: '155'
+  nodes:
+  - reference: U7
+    pin: '33'
+    pinFunction: OUT34_33
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT35-Pad34)
+  code: '156'
+  nodes:
+  - reference: U7
+    pin: '34'
+    pinFunction: OUT35_34
+    pinType: output+no_connect
+- name: unconnected-(U7-OUT36-Pad35)
+  code: '157'
+  nodes:
+  - reference: U7
+    pin: '35'
+    pinFunction: OUT36_35
+    pinType: output+no_connect
+- name: unconnected-(U9-D2-Pad20)
+  code: '158'
+  nodes:
+  - reference: U9
+    pin: '20'
+    pinFunction: D2_20
+    pinType: input+no_connect
+- name: unconnected-(U9-NC-Pad7)
+  code: '159'
+  nodes:
+  - reference: U9
+    pin: '7'
+    pinFunction: NC_7
+    pinType: unspecified+no_connect
+gpioMap: []
+crossSheetSignals: []
+powerRails:
+- net: +3V3
+  nodeCount: 13
+  icConnections:
+  - U9.VDD_9
+- net: GND
+  nodeCount: 42
+  icConnections:
+  - U5.GND_17
+  - U5.AD_37
+  - U5.GND_39
+  - U5.EPAD_45
+  - U7.GND_17
+  - U7.GND_39
+  - U7.EPAD_45
+  - U9.NC(GND)_1
+  - U9.BS0_10
+  - U9.BS1_11
+  - U9.BS2_12
+  - U9.R/~{W}_16
+- net: Net-(U9-VCC)
+  nodeCount: 3
+  icConnections:
+  - U9.VCC_28
+- net: VCC
+  nodeCount: 28
+  icConnections:
+  - U5.VCC_38
+  - U7.AD_37
+  - U7.VCC_38
+  - U9.VBAT_6

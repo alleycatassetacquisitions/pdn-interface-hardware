@@ -1,0 +1,15 @@
+kind: design-context-dump
+status: as-built
+epistemicStatus: observation_not_requirement
+generatedAt: '2026-12-06T14:30:37Z'
+rootSchematic: /home/cyonic/projects/alleycat/hardware/pdn-interface-hardware/pdn-interface-hardware.kicad_sch
+projectDir: /home/cyonic/projects/alleycat/hardware/pdn-interface-hardware
+sourceTool: dump_design_context.py
+connectivitySource: kicad-cli sch export netlist (kicadxml)
+files:
+  asBuilt: as-built.yaml
+  systemMap: system-map.md
+  openQuestions: open-questions.md
+  designRulesDraft: design-rules-draft.yaml
+promotionPolicy: Do not treat this dump as requirements. Use open-questions.md to
+  drive review. Only move validated findings into Konnect design rules.
