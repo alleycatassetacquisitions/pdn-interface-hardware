@@ -1,6 +1,6 @@
 # Constraints — pdn-interface-hardware (OLED, LEDs, buttons, jacks, motor)
 
-Split from `pdn-kit-hardware/constraints.md` on 2026-12-06 (tag `pre-split-2026-12-05`). System rules that cover both boards (the DF40 expansion API, stack height, antenna) live in `pdn-kit-hardware/constraints.md`.
+Split on 2026-12-06 from `constraints.md` in pdn-kit-research (then named pdn-kit-hardware; tag `pre-split-2026-12-05`). System rules that cover both boards (the DF40 expansion API, stack height, antenna) live in `pdn-kit-research/constraints.md`.
 
 ## LED current (firmware-enforced)
 
@@ -14,7 +14,7 @@ Split from `pdn-kit-hardware/constraints.md` on 2026-12-06 (tag `pre-split-2026-
 
 ## Board-to-board connector — carrier side (CN1, DF40C-50DP plug)
 
-- **The spec is `pdn-kit-hardware/design-log/expansion-api.md`;** the pinout is locked in `pdn-kit-hardware/design.yaml` → `interconnect.pinout`. The same pin number carries the same net on CN1 (this board, plug) and CN2 (core board, receptacle).
+- **The spec is `pdn-kit-research/design-log/expansion-api.md`;** the pinout is locked in `pdn-kit-research/design.yaml` → `interconnect.pinout`. The same pin number carries the same net on CN1 (this board, plug) and CN2 (core board, receptacle).
 - **Net names at the connector are the API names** (I2C_*, SPI_*, UART*_*, G0–G10, ADC0, BOARD_ID, INT_N). This board maps them to its functions (DC, BT_PRIM, J1R2, …).
 - **Function-specific parts go on this board:** series resistors, ESD, pull-ups/downs for this board's devices. BOARD_ID: 10k to GND (carrier ID 5, rev A).
 - CN1 pads 51–54 → GND. SPARE_1–3 (31, 38, 39): no-connect flags.

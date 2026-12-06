@@ -1,5 +1,5 @@
-# Board: pdn-interface-hardware. Split from pdn-kit-hardware/bom-targets.yaml on 2026-12-06
-# (tag pre-split-2026-12-05). Passive groups list only this board's refs; the
+# Board: pdn-interface-hardware. Split on 2026-12-06 from bom-targets.yaml in pdn-kit-research
+# (then named pdn-kit-hardware; tag pre-split-2026-12-05). Passive groups list only this board's refs; the
 # LCSC choice per group is shared with the other board.
 #
 # Part identity registry: symbol → LCSC, with selection status.
